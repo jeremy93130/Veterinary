@@ -1,0 +1,326 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Playwrite HU', cursive;
+}
+
+body {
+    background-color: #f7f6f2;
+}
+
+h1 {
+    text-align: center;
+}
+
+.active {
+    text-decoration: underline;
+}
+
+#container {
+    color: #05435c;
+}
+
+header>nav {
+    display: flex;
+}
+
+header>nav>ul {
+    display: flex;
+    justify-content: space-around;
+    width: 70%;
+    margin: auto;
+    list-style: none;
+    padding: none;
+}
+
+header>nav>ul>li {
+    padding: 14px 15px;
+    border-radius: 5px;
+
+    a {
+        font-size: 25px;
+        text-decoration: none;
+        color: #05435c;
+    }
+}
+
+header>nav>ul>li:last-child {
+    margin-right: 10px;
+    background-color: #05435c;
+
+}
+
+header>nav>ul>li:last-child>a {
+    color: white;
+}
+
+/* Partie logo */
+
+#presentation-logo {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+}
+
+#presentation-logo>div {
+    text-align: center;
+    padding: 10px;
+    font-size: 25px;
+}
+
+#chat-logo {
+    width: 100px;
+}
+
+/* Partie Banniere */
+
+#banniere {
+    height: 600px;
+    background-image: url(../img/banniere.png);
+    background-size: cover;
+    background-position: 100% 20%;
+    background-repeat: no-repeat;
+}
+
+#banniere-text {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 40%;
+    align-items: center;
+    text-align: center;
+
+    h1 {
+        margin: 20px 0;
+        font-size: 80px;
+    }
+
+    p {
+        font-size: 25px;
+        width: 80%;
+        margin: 20px 0;
+    }
+
+
+}
+
+button {
+    width: 50%;
+    margin: 50px 0;
+    background-color: #05435c;
+    border-radius: 5px;
+    padding: 10px 0;
+    color: white;
+    cursor: pointer;
+}
+
+/* Fin header */
+
+
+main {
+    display: flex;
+    justify-content: space-evenly;
+    min-height: 60vh;
+}
+
+main>div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main>div>img {
+    width: 150px;
+    margin: 40px 0;
+}
+
+main>div>h3,
+main>div>p {
+    margin: 10px 0;
+    text-align: center;
+}
+
+
+/* Fin du main  */
+
+footer {
+    height: 100px;
+    background-color: #05435c;
+}
+
+
+
+
+/* Page about */
+
+#about {
+    background-image: url(../img/about_us_veto.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+    height: 600px;
+}
+
+#about-presentation {
+    text-align: center;
+    margin: 20px 0;
+}
+
+#about-us-img {}
+
+
+#mission {
+    font-size: larger;
+    margin: 30px 0;
+    text-align: center;
+
+    p {
+        width: 25%;
+        margin: 30px auto;
+    }
+}
+
+.read-more {
+    width: 25%;
+    margin: 20px auto;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.7s ease, opacity 0.7s ease;
+}
+
+.read-more.opened {
+    max-height: 500px;
+    opacity: 1;
+}
+
+
+/* Page services */
+
+#services {
+    text-align: center;
+}
+
+#banniere-oiseau {
+    height: 600px;
+    background-image: url(../img/oiseau_veto.png);
+    background-size: cover;
+    background-position: 75% 27%;
+    background-repeat: no-repeat;
+}
+
+.service-div {
+    width: 25%;
+}
+
+
+/* Partie contact */
+
+#contact {
+    text-align: center;
+    width: 25%;
+    margin: 20px auto;
+}
+
+form>div {
+    display: flex;
+    flex-direction: column;
+    margin: 20px 0;
+}
+
+form input,
+form textarea {
+    border: 1px solid gray;
+    background-color: transparent;
+    border-radius: 7px;
+}
+
+#send-message>button {
+    margin: 0 auto;
+    width: 100%;
+}
+
+#contact-section {
+    display: flex;
+}
+
+#contact-section>div {
+    margin: 0 30px;
+    width: 50%;
+}
+
+#contact-section>form {
+    width: 50%;
+}
+
+#contact-section p {
+    margin: 10px 0;
+}
+
+#contact-section p img {
+    width: 20px;
+    margin: 0 10px 0 0;
+}
+
+#contact-section>div>img {
+    width: 150px;
+    margin: 0 0 0 70px;
+}
+
+
+
+
+/* Theme sombre */
+
+.dark-mode {
+    background-color: black;
+
+    h1,
+    h2,
+    p,
+    a,
+    h3 {
+        color: white;
+    }
+
+    #banniere,
+    #banniere-oiseau,
+    #about {
+        box-shadow: inset 0 0 700px 135px black;
+    }
+
+    #dark-light {
+        background-color: #05435c;
+        color: white;
+    }
+
+    #contact-section p img {
+        background-color: white;
+        border-radius: 50%;
+    }
+
+    label {
+        color: white;
+    }
+
+    input,
+    textarea {
+        background-color: white;
+    }
+}
+
+
+#dark-light {
+    width: 60px;
+    border-radius: 50%;
+    border: 2px solid black;
+    background-color: white;
+    color: #05435c;
+    position: fixed;
+    right: 10px;
+    bottom: 0;
+}
